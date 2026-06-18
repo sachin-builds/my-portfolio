@@ -1,0 +1,62 @@
+.card{
+    width: 90%;
+    max-width: 400px;
+    height: 170px;
+    background-color: rgb(20,25,31);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 2px 2px 10px black, 2px 2px 20px black;
+    border-radius: 10px;
+    transition: all 0.2s;
+    cursor: pointer;
+    flex-shrink: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.card:hover{
+    box-shadow: 2px 2px 10px #7ad7ea, 2px 2px 20px #7ad7ea;
+}
+.hovercard img{
+    height: 80%;
+    filter: drop-shadow(2px 2px 10px black);
+}
+.hovercard{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top,#7ad7ea79,rgba(0, 0, 0, 0.447));
+    position: absolute;
+    
+    bottom: -10px;
+    left: -10px; 
+    width: calc(100% + 20px); 
+    height: calc(100% + 20px);
+
+    transform: translateY(105%);
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(7px);
+    overflow: hidden;
+}
+.card:hover .hovercard{
+    transform: translateY(0%);
+
+}
+
+.card h1{
+    background: linear-gradient(to right, #7ad7ea,white);
+    background-clip: text;
+    color: transparent;
+    
+}
+
+#sw-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
